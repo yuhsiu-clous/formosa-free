@@ -497,7 +497,7 @@ const say=txt=>`<button class="say" data-say="${esc(txt)}" aria-label="播放英
 function toast(html,ms=1500){const el=$("#toast");el.innerHTML=html;el.classList.add("show");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("show"),ms)}
 function setHash(h){try{history.replaceState(null,"",location.pathname+location.search+(h?"#"+h:""))}catch(e){}}
 function bar(title,sub,topic){return `<div class="bar"><button class="ib" data-go="home" aria-label="回遊戲首頁">🏠 遊戲首頁</button>
- <a class="ib catb" href="/index.html" target="_blank" rel="noopener" aria-label="回總目錄">📚 總目錄</a>
+ <a class="ib catb" href="https://formosa-guides.blogspot.com/2026/10/blog-post.html" target="_blank" rel="noopener" aria-label="回總目錄">📚 總目錄</a>
  <div class="ttl">${title}${sub?`<small class="en">${sub}</small>`:""}</div></div>`}
 document.addEventListener("click",e=>{
   const s=e.target.closest("[data-say]");if(s){e.preventDefault();speak(s.dataset.say,s.dataset.slow?.6:0);return}
@@ -523,7 +523,7 @@ function showName(){document.documentElement.style.setProperty("--c","#2F9BEA");
 
 /* ---------- 首頁 ---------- */
 function showHome(){setHash("");document.documentElement.style.setProperty("--c","#2F9BEA");
-  app.innerHTML=`<div class="bar"><div class="ttl">🏝️ 福爾摩沙小導遊<small class="en">Little Guides of Formosa</small></div><a class="ib catb" href="/index.html" target="_blank" rel="noopener" aria-label="回總目錄">📚 總目錄</a></div>
+  app.innerHTML=`<div class="bar"><div class="ttl">🏝️ 福爾摩沙小導遊<small class="en">Little Guides of Formosa</small></div><a class="ib catb" href="https://formosa-guides.blogspot.com/2026/10/blog-post.html" target="_blank" rel="noopener" aria-label="回總目錄">📚 總目錄</a></div>
    <div class="hello"><h1>嗨，${esc(S.name)}！</h1><p>選一個主題，先學習、再闖關。每個主題全部過關，就能拿到那個主題的成就證書。</p></div>
    <div class="tgrid">${TOPICS.map((t,i)=>{const c=count(t.id),n=t.levels.length;return `<button class="tcard ${t.ind?"wide":""}" style="--tc:${t.color}" data-go="topic:${t.id}">
      ${c===n?'<span class="medal">🏅</span>':""}<div class="ico">${t.icon}</div><b>${i+1}. ${t.zh}</b><span class="en">${t.en}</span>
@@ -1503,7 +1503,7 @@ function mapTeach(box,startBtn){const L={dist:true,pins:true,nat:true};let info=
   };render();return box}
 function showMapTeach(){clean();window.scrollTo(0,0);const t=T("taipei");document.documentElement.style.setProperty("--c",t.color);
   app.innerHTML=`<div class="bar"><button class="ib" data-go="topic:taipei" aria-label="回遊戲首頁">🏠 遊戲首頁</button>
-   <a class="ib catb" href="/index.html" target="_blank" rel="noopener">📚 總目錄</a><div class="ttl">🗺️ 臺北全圖教學<small class="en">Map of Taipei</small></div></div><div id="mtb"></div>`;
+   <a class="ib catb" href="https://formosa-guides.blogspot.com/2026/10/blog-post.html" target="_blank" rel="noopener">📚 總目錄</a><div class="ttl">🗺️ 臺北全圖教學<small class="en">Map of Taipei</small></div></div><div id="mtb"></div>`;
   mapTeach($("#mtb"),"")}
 (function(){const css=document.createElement("style");css.textContent=`
 .mth{font-size:20px;margin:4px 0}.mth .en{font-size:14px;color:var(--muted)}
@@ -1618,7 +1618,7 @@ function histTeach(box,startBtn){let tab="qing";
   render();return box}
 function showHistTeach(){clean();window.scrollTo(0,0);const t=T("taipei");document.documentElement.style.setProperty("--c",t.color);
   app.innerHTML=`<div class="bar"><button class="ib" data-go="topic:taipei" aria-label="回遊戲首頁">🏠 遊戲首頁</button>
-   <a class="ib catb" href="/index.html" target="_blank" rel="noopener">📚 總目錄</a><div class="ttl">📜 臺北歷史教學<small class="en">Taipei through time</small></div></div><div id="htb"></div>`;
+   <a class="ib catb" href="https://formosa-guides.blogspot.com/2026/10/blog-post.html" target="_blank" rel="noopener">📚 總目錄</a><div class="ttl">📜 臺北歷史教學<small class="en">Taipei through time</small></div></div><div id="htb"></div>`;
   histTeach($("#htb"),"")}
 (function(){const css=document.createElement("style");css.textContent=`
 .htabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}.htabs::-webkit-scrollbar{display:none}

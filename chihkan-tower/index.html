@@ -1834,7 +1834,7 @@ function card(){
    <div class="zz-row"><button class="zz-b" id="zz-x">回到遊戲 Back to the game</button></div>`);
   o.querySelector('#zz-x').onclick=close; o.querySelectorAll('[data-gi]').forEach(b=>b.onclick=()=>{const l=C.levels[+b.dataset.gi]; close(); if(l.go){try{new Function(l.go)()}catch(e){}} window.scrollTo(0,0)}); o.addEventListener('click',e=>{if(e.target===o)close()});
 }
-const CAT_URL='/index.html';
+const CAT_URL='https://formosa-guides.blogspot.com/2026/10/blog-post.html';
 function goHome(){close();const l=document.getElementById('ll-ov');if(l)l.remove();try{if(C.home)new Function(C.home)()}catch(e){}try{window.scrollTo(0,0)}catch(e){}}
 function fab(){ let b=document.getElementById('zz-fab'); if(!S.name){const d=document.getElementById('zz-dock');if(d)d.remove();return}
   if(!b){const d=document.createElement('div');d.id='zz-dock';d.className='zz-dock';b=document.createElement('button');b.id='zz-fab';b.className='zz-fab';b.onclick=card;d.appendChild(b);
